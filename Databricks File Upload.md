@@ -6,4 +6,4 @@ Databricks CLI must be installed and user authenticated against the environment 
 Grab the path for the upload destination from the web interface.
 
 code:
-`databricks fs cp <local path for file> dbfs:<Databricks Upload Destination>
+`databricks fs cp <local path for file> dbfs:<Databricks Upload Destination>`
