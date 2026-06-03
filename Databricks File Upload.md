@@ -1,4 +1,4 @@
-#databricks, #tirerack
+#databricks
 
 Databricks CLI works best for uploading large files. Anything larger than 100MB is better off using the CLI to upload over the web interface.
 Databricks CLI must be installed and user authenticated against the environment being used.

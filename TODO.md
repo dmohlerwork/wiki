@@ -1,0 +1,3 @@
+[Practical SQL: PREPARE, EXECUTE, and EXECUTE IMMEDIATE](https://www.mcpressonline.com/programming/sql/practical-sql-prepare-execute-and-execute-immediate)
+[Get Current source line number in RPGLE](https://www.google.com/search?q=rpgle+get+current+source+line+number&rlz=1C1GCEA_enUS1180US1180&oq=rpgle+get+current+source+line+number&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRirAjIHCAUQIRifBTIHCAYQIRifBdIBCTMxMzEyajBqN6gCALACAA&sourceid=chrome&ie=UTF-8)
+[Write your own job log messages from RPGLE](https://github.com/BrianGarland/blog/issues/4)
