@@ -20,3 +20,6 @@ CREATE TABLE <library>.<table name>
 );
 
 For data types see [IBMi SQL Data Types].
+
+# IBM i
+Note that this creates a SQL table. A DDS file requires compilation and cannot use the SQL data types.
